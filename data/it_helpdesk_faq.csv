@@ -1,0 +1,16 @@
+id,category,question,answer
+1,Password,How do I reset my password?,Go to password.theaibit.example and click 'Forgot password'. A reset link is sent to your personal phone by SMS. Passwords must be at least 14 characters long.
+2,Password,How often do I need to change my password?,Passwords expire every 180 days. You will get an email reminder 7 days before expiry.
+3,VPN,How do I connect to the VPN?,Install the 'ZenConnect' app from the Self Service portal and sign in with your work email. The VPN is required to access internal dashboards from outside the office.
+4,VPN,The VPN keeps disconnecting. What should I do?,Make sure you are on the latest version of ZenConnect (version 5.2 or above). If it still disconnects restart your router and raise a ticket with the label 'vpn-issue'.
+5,WiFi,What is the office WiFi password?,Connect to the 'The-AI-Bit-Staff' network and log in with your work email and password. Guests should use the 'The-AI-Bit-Guest' network with the daily code shown at reception.
+6,Laptop,My laptop is broken. How do I get a replacement?,Raise a ticket with the label 'hardware'. You will receive a loaner laptop within 1 business day. Repairs usually take 5 to 7 business days.
+7,Laptop,When will my laptop be upgraded?,Laptops are refreshed every 3 years. You will get an email from IT 30 days before your refresh date.
+8,Software,How do I install new software?,Use the Self Service app on your laptop. If the software is not listed raise a ticket with the label 'software-request'. Approval takes up to 2 business days.
+9,Software,Can I use ChatGPT or other AI tools for work?,Yes but only the company-approved tools listed on the AI Tools wiki page. Never paste customer data or source code into unapproved AI tools.
+10,Email,How do I set up email on my phone?,Install the Microsoft Outlook app and sign in with your work email. Your phone must have a screen lock enabled.
+11,Email,How do I report a phishing email?,Click the 'Report Phish' button in Outlook. Do not click links or open attachments. The security team reviews reports within 1 hour.
+12,Printer,How do I print in the office?,Printers are on every floor. Add the printer 'The-AI-Bit-Print' from the Self Service app and pick up your print by tapping your ID card on the printer.
+13,Accounts,I am locked out of my account. What do I do?,Accounts lock after 5 failed login attempts. Wait 15 minutes or call the IT helpdesk at extension 4040 to unlock it immediately.
+14,Meetings,How do I book a meeting room?,Use the Rooms tab in Google Calendar. Rooms can be booked for a maximum of 2 hours at a time.
+15,Accessories,Can I get a second monitor or headphones?,Each employee can order one extra monitor and one pair of noise-cancelling headphones per year from the Self Service app.

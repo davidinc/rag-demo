@@ -1,0 +1,33 @@
+The AI Bit - EMPLOYEE HANDBOOK (2026 EDITION)
+
+1. About The AI Bit
+The AI Bit is a 240-person software company headquartered in Toronto, Canada, with a second office in Austin, Texas. We build analytics software for logistics companies. Our CEO is Aquib Ajani.
+
+2. Working Hours
+Core working hours are 11:00 AM to 4:00 PM local time, Monday to Thursday. Outside of core hours, employees may plan their own schedule. Fridays are "Focus Fridays": no internal meetings are allowed before 2:00 PM.
+
+3. Paid Time Off
+- Every full-time employee gets 24 days of paid annual leave per calendar year.
+- Up to 6 unused days can be carried over to the next year. Carried-over days expire on March 31.
+- Employees also get 10 paid sick days per year. A doctor's note is only required for sick leave longer than 3 consecutive days.
+- Every employee gets a paid "Birthday Day Off", which must be taken within 7 days of their birthday.
+
+4. Parental Leave
+Primary caregivers receive 26 weeks of fully paid parental leave. Secondary caregivers receive 8 weeks of fully paid leave. Parental leave can be taken in up to 3 separate blocks within the child's first 18 months.
+
+5. Remote Work
+Employees may work remotely up to 3 days per week. Tuesdays are "Team Days" and everyone is expected in the office. Employees get a one-time home office allowance of 40,000 INR (or 500 USD for the Austin office).
+
+6. Learning Budget
+Each employee has an annual learning budget of 60,000 INR (or 750 USD). It can be used for courses, books, certifications and conference tickets. Unused learning budget does not carry over.
+
+7. Office Perks
+- Free lunch is served in the office on Tuesdays and Thursdays.
+- Dogs are welcome in the Pune office on Fridays only, as long as they are friendly and vaccinated.
+- The office gym is open from 6:00 AM to 10:00 PM.
+
+8. Equipment
+New joiners receive a MacBook Pro or a Lenovo ThinkPad (their choice) and one external monitor. Laptops are refreshed every 3 years.
+
+9. Contact
+For HR questions, email people@theaibit.example or message the #ask-people Slack channel. For IT issues, raise a ticket at helpdesk.theaibit.example.
